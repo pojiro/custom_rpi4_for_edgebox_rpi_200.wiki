@@ -1,4 +1,4 @@
-## About Edgebox RPI 200
+# About Edgebox RPI 200
 
 https://jp.seeedstudio.com/EdgeBox-RPI4-A-4G32G-WiFi-p-4971.html
 
@@ -9,6 +9,8 @@ https://jp.seeedstudio.com/EdgeBox-RPI4-A-4G32G-WiFi-p-4971.html
 - スイッチサイエンス
 - マルツ
 - 秋月電子通商
+
+# How to use
 
 ## Add deps
 
