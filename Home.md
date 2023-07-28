@@ -12,6 +12,8 @@ https://jp.seeedstudio.com/EdgeBox-RPI4-A-4G32G-WiFi-p-4971.html
 
 # How to use
 
+sample project is here, https://github.com/pojiro/edgebox_rpi_200_test
+
 ## Add deps
 
 ```
@@ -32,7 +34,7 @@ https://jp.seeedstudio.com/EdgeBox-RPI4-A-4G32G-WiFi-p-4971.html
 {
   :edgebox_rpi_200,
   git: "https://github.com/pojiro/custom_rpi4_for_edgebox_rpi_200.git",
-  tag: "v1.22.2+edgebox",
+  tag: "v1.23.0+edgebox",
   runtime: false,
   targets: :edgebox_rpi_200
 },
